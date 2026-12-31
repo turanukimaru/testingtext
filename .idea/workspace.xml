@@ -6,9 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="1a6fbb09-9675-4555-9d0d-78703c1ac837" name="変更" comment="初期コミット">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Writerside/text/005D.ast" beforeDir="false" afterPath="$PROJECT_DIR$/Writerside/text/005D.ast" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Writerside/text/006A.ast" beforeDir="false" afterPath="$PROJECT_DIR$/Writerside/text/006A.ast" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Writerside/text/oo0.ast" beforeDir="false" afterPath="$PROJECT_DIR$/Writerside/text/oo0.ast" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
